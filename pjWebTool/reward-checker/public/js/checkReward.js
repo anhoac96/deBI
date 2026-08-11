@@ -1,0 +1,1 @@
+document.getElementById('navbar').textContent = 'Tra cứu trúng thưởng';

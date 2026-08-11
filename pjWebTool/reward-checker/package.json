@@ -1,0 +1,13 @@
+{
+  "name": "reward-checker",
+  "version": "1.0.0",
+  "description": "Ứng dụng tra cứu trúng thưởng nhiều site Oracle",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "dotenv": "^16.4.1",
+    "express": "^4.19.2",
+    "json2csv": "^5.0.7",
+    "oracledb": "^6.5.0"
+  }
+}
